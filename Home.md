@@ -15,7 +15,7 @@
 ### Проектирование и требования
 * **[Глоссарий](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Glossary)** — терминология предметной области.
 * **[Функциональные требования](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Functional-Requirements)** — описание возможностей системы и сценарии использования (Use Case).
-* **[Дополнительная спецификация---](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Дополнительная-спецификация)** — нефункциональные требования (надежность, производительность).
+* **[Дополнительная спецификация](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Supplementary-Specification)** — нефункциональные требования (надежность, производительность).
 
 ### Техническая реализация
 * **[Спецификация проекта](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Project-Specification)** — диаграммы классов, последовательности и архитектура ПО.
