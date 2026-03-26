@@ -19,7 +19,7 @@
 
 ### Техническая реализация
 * **[Спецификация проекта](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Project-Specification)** — диаграммы классов, последовательности и архитектура ПО.
-* **[Схема базы данных](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Database Schema)** — описание структуры таблиц SQLite3.
+* **[Схема базы данных](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Database-Schema)** — описание структуры таблиц SQLite3.
 * **[Репозиторий проекта](https://github.com/Nastya404/tpmp-lab4)** — ссылка на исходный код приложения.
 
 ### Индивидуальные проекты студентов
