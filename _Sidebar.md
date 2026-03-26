@@ -2,7 +2,7 @@
 
 * **[Глоссарий](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Glossary)**
 * **[Функциональные требования](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Functional-Requirements)**
-* **[Дополнительная спецификация---](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Supplementary-Specification)** 
+* **[Дополнительная спецификация](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Supplementary-Specification)** 
 * **[Спецификация проекта](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Project-Specification)**
 * **[Схема базы данных](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Database-Schema)**
 * **[Репозиторий проекта](https://github.com/Nastya404/tpmp-lab4)** 
