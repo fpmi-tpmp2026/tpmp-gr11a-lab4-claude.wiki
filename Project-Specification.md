@@ -6,7 +6,7 @@
 
 Поскольку приложение разработано на языке C, диаграмма описывает логическую структуру модулей и ключевых структур данных.
 
-![классы](https://github.com/user-attachments/assets/5d8de876-92bc-4219-8b37-1da0a7d80d16)
+<img width="1351" height="701" alt="class" src="https://github.com/user-attachments/assets/2036d77a-d426-478f-b62f-230649f96ad0" />
 
 **Описание модулей:**
 
