@@ -5,7 +5,8 @@
 ## ER-диаграмма
 Ниже представлена визуальная схема таблиц и связей между ними. Схема учитывает ограничения целостности (Primary Keys, Foreign Keys) и бизнес-логику (Triggers).
 
-![SQL](https://github.com/user-attachments/assets/76863e91-fdb3-4d30-9b3c-faf12c515979)
+<img width="776" height="391" alt="Autopark-2026-03-28_12-44" src="https://github.com/user-attachments/assets/ab587b77-9e46-4661-a0df-200dc303a109" />
+
 
 ## Описание таблиц
 
