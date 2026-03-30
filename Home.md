@@ -28,4 +28,4 @@
 * **[Ярмолик Анастасия](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Yarmolik-Anastasiya)**
 
 ### Итоги
-* **[Презентация проекта---](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Презентация-проекта)** — отчет о проделанной работе и распределении ролей.
+* **[Презентация проекта](https://github.com/fpmi-tpmp2026/tpmp-gr11a-lab4-claude/wiki/Презентация-проекта)** — отчет о проделанной работе и распределении ролей.
